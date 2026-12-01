@@ -170,7 +170,7 @@ public class ExampleService {
           // Create a simple request
          OpenAIRequest request = openAIService.createRequestBuilder()
                 .userMessage("Tell me a joke.")
-                .model("chatgpt-4o-latest")
+                .model("gpt-6.2-sol")
                 .outputTokens(8000)
                 .systemPrompt("You only tell jokes about birds")
                 .build();

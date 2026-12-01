@@ -44,7 +44,7 @@ class OpenAIServiceTest {
     void testSendCustomRequest() {
         log.info(null != openAIService ? "OpenAI service is not null" : "OpenAI service is null");
         // Create a test request
-        OpenAIRequest request = openAIService.createRequestBuilder().userMessage("Tell me a joke.").model("chatgpt-4o-latest").outputTokens(8000)
+        OpenAIRequest request = openAIService.createRequestBuilder().userMessage("Tell me a joke.").model("gpt-6.2-sol").outputTokens(8000)
                 .systemPrompt("You only tell jokes about birds").build();
 
         // Send the request and get the response
