@@ -48,7 +48,7 @@ public class OpenAIRequest {
     /**
      * The maximum number of tokens to be generated in the response.
      */
-    @JsonProperty("max_tokens")
+    @JsonProperty("max_completion_tokens")
     private int maxTokens;
 
     /**
