@@ -22,7 +22,7 @@ import lombok.Data;
  *     openai:
  *       api-key: ${OPENAI_API_KEY}
  *       api-endpoint: https://api.openai.com/v1/chat/completions
- *       model: gpt-4o
+ *       model: gpt-6.2-sol
  *       output-tokens: 4096
  *       system-prompt: "You are a helpful assistant."
  * </pre>
@@ -31,7 +31,7 @@ import lombok.Data;
  * <ul>
  *   <li>api-key: Your OpenAI API key (required)</li>
  *   <li>api-endpoint: OpenAI API endpoint URL (defaults to chat completions endpoint)</li>
- *   <li>model: Default model to use (defaults to gpt-4o or as specified)</li>
+ *   <li>model: Default model to use (defaults to gpt-6.2-sol)</li>
  *   <li>output-tokens: Maximum tokens in responses (defaults to 4096)</li>
  *   <li>system-prompt: Default system prompt (defaults to "You are a helpful assistant.")</li>
  * </ul>

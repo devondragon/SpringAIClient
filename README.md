@@ -137,7 +137,7 @@ ds:
   ai:
     openai:
       api-key: ${OPENAI_API_KEY} # OpenAI API key
-      model: gpt-4o # OpenAI model
+      model: gpt-6.2-sol # OpenAI model
       output-tokens: 4096 # OpenAI max output tokens
       api-endpoint: https://api.openai.com/v1/chat/completions
       system-prompt: "You are a helpful assistant."
